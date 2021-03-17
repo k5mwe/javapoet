@@ -100,6 +100,7 @@ public class TypeName extends Initializable<TypeName> implements Initializer<Typ
   }
 
   private TypeName(String keyword, List<AnnotationSpec> annotations) {
+	this.keyword = keyword;
 	this.annotationList = annotations;
 	this.annotations = Util.immutableList(annotationList);
 	this.keyword = keyword;
