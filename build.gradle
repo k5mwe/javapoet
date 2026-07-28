@@ -23,7 +23,7 @@ dependencies {
     testImplementation(group: 'com.google.testing.compile', name: 'compile-testing', version: '0.19')
     testImplementation(group: 'com.google.jimfs', name: 'jimfs', version: '1.2')
     testImplementation(group: 'org.mockito', name: 'mockito-core', version: '4.5.1')
-    testImplementation(group: 'org.eclipse.jdt.core.compiler', name: 'ecj', version: '4.6.1')
+    testImplementation "org.eclipse.jdt:ecj:3.43.0"
 }
 
 sourceSets {
@@ -49,6 +49,6 @@ jar {
     manifest {
         attributes 'Implementation-Title': 'P3/COBOL - Javapoet Subsystem', 
         'Implementation-Version': project.version,
-        'Automatic-Module-Name': 'com.squareup.javapoet'
+        'Automatic-Module-Name': 'com.turrettech.javapoet'
     }
 }
