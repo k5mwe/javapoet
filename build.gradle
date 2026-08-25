@@ -23,7 +23,7 @@ dependencies {
     testImplementation(group: 'com.google.testing.compile', name: 'compile-testing', version: '0.19')
     testImplementation(group: 'com.google.jimfs', name: 'jimfs', version: '1.2')
     testImplementation(group: 'org.mockito', name: 'mockito-core', version: '4.5.1')
-    testImplementation "org.eclipse.jdt:ecj:3.43.0"
+    testImplementation "org.eclipse.jdt:ecj:3.45.0"
 }
 
 sourceSets {
